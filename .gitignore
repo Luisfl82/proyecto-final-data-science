@@ -1,0 +1,18 @@
+# Secretos
+.env
+# Entornos y cache de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Datos generados por el pipeline
+data/raw/clima_raw.json
+data/processed/*.parquet
+data/*.db
+*.sqlite
+# Modelos entrenados
+models/*.joblib
+# Sistema
+.DS_Store
+Thumbs.db
